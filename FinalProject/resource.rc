@@ -1,0 +1,4 @@
+TankImage   Image   "TankBitmap.png"
+CannonImage   Image   "Cannon.png"
+ObstacleImage   Image   "Obstacle.png"
+ExplodeSound   WAVE   "explode.wav"
